@@ -14,7 +14,7 @@ Demonstrar na prática o funcionamento do _Pub/Sub Pattern_ através de um exemp
 
 
 ```shell
-cd 'sua/pasta'
+cd 'paste'
 deno run .\src\WazeSimulation.ts
 ...
 ```
